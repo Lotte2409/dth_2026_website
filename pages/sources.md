@@ -26,7 +26,7 @@
 1. Omeka. “Project” Omeka - Project
 2. Omeka Github. 2026. “Omeka Github” omeka/Omeka: A flexible web publishing platform for the display of library, museum and scholarly collections, archives and exhibitions.
 
-## sources for page four
+## Sources for page four
 
 1. Digitaliseringsstyrelsen 2026. “Svindelopkald” https://digst.dk/tele/telefoni-og-internet/information-til-borgere-og-slutkunder/svindelopkald/#accordion-hvad-er-svindelopkald 
 2. Digitaliseringssyrelsen regler. 2026. “Nye regler skal bekæmpe svindelopkald”  https://digst.dk/nyheder/nyhedsarkiv/2026/september/ny-indsats-over-for-telesvindel-bekendtgoerelse/ 
