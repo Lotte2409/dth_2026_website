@@ -66,7 +66,9 @@ The split between the technologies I chose and the ones imposed is very evident:
 
 Technologies in general are helpful tools in many instances; they do not only serve practical purposes but also serve as entertainment. As we share a lot of our personal data on various platforms, this data can be used against us. For instance, if a platform gets hacked, our data is compromised, putting our digital safety at risk. Often, people are unaware of how much data is stored and do not know what is actually compromised in a data breach. Is it our names, passwords, or even more sensitive data? In this way, technologies are helpful, but we need to be careful with the amount of data we share, as there is always a risk of a third person stealing the data. It is super convenient to have access to your bank account, to connect with people on Instagram, or simply have your health data in an app, but all of this is feeding data to the technology. Just from the Instagram posts you upload, strangers can get countless pieces of information about you, and this is a risk everyone should be aware of. Your data is not as safe as you think.
 
-**A deep dive into three technologies** 
+## A deep dive into three technologies
+
+**Rejsekort App** 
 
 The Rejsekort app is operated by Rejsekort & Rejseplan A/S, the app in general was developed by a Swiss company, Fairtiq, on behalf of Rejsekort & Rejseplan A/S (Rejsekort 2026). The funding for the App stems from “Danske trafikvirksomheder”. The app, or Rejsekort in general, was created as a way to have a collective system for public transport in Denmark and thus is funded by them (Rejsekort 2026). The App does run via multiple technology services according to Rejsekort’s Privatlivspolitik for Rejsekort-appen Fairtiq is using “MailJet, Amazon Simple Email Service and LINK Mobility to send both mails and SMS’s to Rejsekort users, in addition to VIPPS MobilePay and Frisbii for payment and Lector for other case processing” (Rejsekort 2026, 8). Data is stored on servers by AWS Amazon (Rejsekort 2026, 8).
 
