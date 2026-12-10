@@ -41,7 +41,8 @@ Technologies are a huge part of one's everyday life; we use many without even th
 •	I chose it 
 
 The split between the technologies I chose and the ones imposed is very evident: the chosen ones serve an entertainment purpose whereas the others serve functional purposes. So what would happen if they stopped working from one day to another?
-My ranking from worst to best if they stopped working
+
+**My ranking from worst to best if they stopped working**
 
 1.	If MitID stopped working, most technologies that are relevant for my daily life would stop working as well. I would not be able to pay my rent or look at my “Journal” or Emails I got from public authorities, such as the tax department. For many, I would simply choose to call them and explain the situation and thus find a way around it. 
 
@@ -65,15 +66,15 @@ My ranking from worst to best if they stopped working
 
 Technologies in general are helpful tools in many instances; they do not only serve practical purposes but also serve as entertainment. As we share a lot of our personal data on various platforms, this data can be used against us. For instance, if a platform gets hacked, our data is compromised, putting our digital safety at risk. Often, people are unaware of how much data is stored and do not know what is actually compromised in a data breach. Is it our names, passwords, or even more sensitive data? In this way, technologies are helpful, but we need to be careful with the amount of data we share, as there is always a risk of a third person stealing the data. It is super convenient to have access to your bank account, to connect with people on Instagram, or simply have your health data in an app, but all of this is feeding data to the technology. Just from the Instagram posts you upload, strangers can get countless pieces of information about you, and this is a risk everyone should be aware of. Your data is not as safe as you think.
 
-## A deep dive into three technologies 
+**A deep dive into three technologies** 
 
 The Rejsekort app is operated by Rejsekort & Rejseplan A/S, the app in general was developed by a Swiss company, Fairtiq, on behalf of Rejsekort & Rejseplan A/S (Rejsekort 2026). The funding for the App stems from “Danske trafikvirksomheder”. The app, or Rejsekort in general, was created as a way to have a collective system for public transport in Denmark and thus is funded by them (Rejsekort 2026). The App does run via multiple technology services according to Rejsekort’s Privatlivspolitik for Rejsekort-appen Fairtiq is using “MailJet, Amazon Simple Email Service and LINK Mobility to send both mails and SMS’s to Rejsekort users, in addition to VIPPS MobilePay and Frisbii for payment and Lector for other case processing” (Rejsekort 2026, 8). Data is stored on servers by AWS Amazon (Rejsekort 2026, 8).
 
-## Spotify 
+**Spotify** 
 
 Spotify was designed by Daniel Ek and Martin Lorentzon as a legal way to stream copyrighted music (The Editors of Encyclopædia Britannica, 2026). It mainly runs on Google Cloud Platform (Spotify 2016). Additional information on where it runs is quite hard to find, as it changed a lot throughout the years, especially with the change to Google’s Cloud Platform. Through the Spotify website, I could not easily find the information. Spotify is mainly funded through premium subscriptions by its users, or through ads, which you have to listen to if you choose to use Spotify for free (Perco 2026). 
 
-## WhatsApp
+**WhatsApp**
 
 WhatsApp was designed by Brian Acton and Jan Koum, back in 2009, and after the release got $250,000 in seed funding. Later, they got an $ 8 million investment from Sequoia Capital for 15% of ownership and an additional  $50 million later (Martin 2026). In 2019, WhatsApp was bought by Facebook. 
 Your Data can be stored in iCloud or your Google account if you choose to make a backup (WhatsApp). It is quite hard to find information on where WhatsApp servers run, but considering that they owned by META who has most of their datacentres in the USA 28 out of 32 (Von Sydow 2026), it is safe to assume that WhatsApp runs on the same servers, especially considering the data breach from WhatsApp to Facebook (Martin 2026). 
